@@ -1,0 +1,28 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 i2c.net
+
+This dataset (the curated compilation of i2c addresses, voltages and
+connector data in this repository) is licensed under the Creative Commons
+Attribution 4.0 International License.
+
+You are free to:
+  - Share  — copy and redistribute the material in any medium or format
+  - Adapt  — remix, transform, and build upon the material
+  for any purpose, even commercially.
+
+Under the following term:
+  - Attribution — You must give appropriate credit to "i2c.net"
+    (https://i2c.net) with a link to the source, provide a link to this
+    license, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests i2c.net endorses
+    you or your use.
+
+No warranties are given. The individual address and voltage figures are
+facts drawn from manufacturers' public datasheets and are not themselves
+subject to copyright; this license applies to the selection, arrangement
+and curation of that data.
+
+The full legal text of the CC BY 4.0 license is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode

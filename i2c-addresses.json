@@ -1,0 +1,983 @@
+{
+  "meta": {
+    "name": "i2c-address-dataset",
+    "description": "Curated, datasheet-checked i2c addresses, voltages and connector data for common sensors and breakout boards.",
+    "source": "https://i2c.net",
+    "license": "CC-BY-4.0",
+    "generated": "2026-07-24",
+    "board_count": 50
+  },
+  "boards": [
+    {
+      "part": "1.9inch Segment e-Paper",
+      "chip": "Waveshare 1.9inch Segment e-Paper",
+      "category": "Display",
+      "type": "display",
+      "i2c_addresses": [
+        "0x3C",
+        "0x3D"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [],
+      "datasheet": "https://www.waveshare.com/wiki/1.9inch_Segment_e-Paper_Module",
+      "reference": "https://i2c.net/boards/epaper-segment-19/"
+    },
+    {
+      "part": "ADS1015",
+      "chip": "TI ADS1015",
+      "category": "ADC",
+      "type": "adc",
+      "i2c_addresses": [
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2,
+      "voltage_max": 5.5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.ti.com/product/ADS1015",
+      "reference": "https://i2c.net/boards/ads1015/"
+    },
+    {
+      "part": "ADS1115",
+      "chip": "TI ADS1115",
+      "category": "ADC",
+      "type": "adc",
+      "i2c_addresses": [
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2,
+      "voltage_max": 5.5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt",
+        "grove"
+      ],
+      "datasheet": "https://www.ti.com/product/ADS1115",
+      "reference": "https://i2c.net/boards/ads1115/"
+    },
+    {
+      "part": "ADXL345",
+      "chip": "Analog Devices ADXL345",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x1D",
+        "0x53"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "grove"
+      ],
+      "datasheet": "https://www.analog.com/en/products/adxl345.html",
+      "reference": "https://i2c.net/boards/adxl345/"
+    },
+    {
+      "part": "AHT20",
+      "chip": "Aosong AHT20",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x38"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt",
+        "grove"
+      ],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/aht20/"
+    },
+    {
+      "part": "AMG8833",
+      "chip": "Panasonic AMG8833 Grid-EYE",
+      "category": "Thermal imaging",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x69",
+        "0x68"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/amg8833/"
+    },
+    {
+      "part": "APDS-9960",
+      "chip": "Broadcom APDS-9960",
+      "category": "Gesture",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x39"
+      ],
+      "address_selectable": false,
+      "voltage_min": 2.4,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.broadcom.com/products/optical-sensors/integrated-ambient-light-and-proximity-sensors/apds-9960",
+      "reference": "https://i2c.net/boards/apds9960/"
+    },
+    {
+      "part": "BH1750",
+      "chip": "Rohm BH1750",
+      "category": "Light",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x23",
+        "0x5C"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt",
+        "grove"
+      ],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/bh1750/"
+    },
+    {
+      "part": "BME280",
+      "chip": "Bosch BME280",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x76",
+        "0x77"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/",
+      "reference": "https://i2c.net/boards/bme280/"
+    },
+    {
+      "part": "BME680",
+      "chip": "Bosch BME680",
+      "category": "Air quality",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x76",
+        "0x77"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors/bme680/",
+      "reference": "https://i2c.net/boards/bme680/"
+    },
+    {
+      "part": "BMP280",
+      "chip": "Bosch BMP280",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x76",
+        "0x77"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/",
+      "reference": "https://i2c.net/boards/bmp280/"
+    },
+    {
+      "part": "BNO080",
+      "chip": "CEVA BNO080",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x4A",
+        "0x4B"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.4,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "qwiic"
+      ],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/bno080/"
+    },
+    {
+      "part": "DRV2605L",
+      "chip": "TI DRV2605L",
+      "category": "Haptics",
+      "type": "driver",
+      "i2c_addresses": [
+        "0x5A"
+      ],
+      "address_selectable": false,
+      "voltage_min": 2.5,
+      "voltage_max": 5.2,
+      "connector_standards": [],
+      "datasheet": "https://www.ti.com/product/DRV2605L",
+      "reference": "https://i2c.net/boards/drv2605l/"
+    },
+    {
+      "part": "DS3231",
+      "chip": "Maxim DS3231",
+      "category": "Real-time clock",
+      "type": "rtc",
+      "i2c_addresses": [
+        "0x68"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.analog.com/en/products/ds3231.html",
+      "reference": "https://i2c.net/boards/ds3231/"
+    },
+    {
+      "part": "EMC2101",
+      "chip": "Microchip EMC2101",
+      "category": "Fan control",
+      "type": "driver",
+      "i2c_addresses": [
+        "0x4C"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3,
+      "voltage_max": 3.6,
+      "connector_standards": [],
+      "datasheet": "https://www.microchip.com/en-us/product/EMC2101",
+      "reference": "https://i2c.net/boards/emc2101/"
+    },
+    {
+      "part": "ENS160",
+      "chip": "ScioSense ENS160",
+      "category": "Air quality",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x52",
+        "0x53"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.sciosense.com/ens160/",
+      "reference": "https://i2c.net/boards/ens160/"
+    },
+    {
+      "part": "HMC5883L",
+      "chip": "Honeywell HMC5883L",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x1E"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "grove"
+      ],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/hmc5883l/"
+    },
+    {
+      "part": "INA219",
+      "chip": "TI INA219",
+      "category": "Power monitoring",
+      "type": "adc",
+      "i2c_addresses": [
+        "0x40",
+        "0x41",
+        "0x42",
+        "0x43",
+        "0x44",
+        "0x45",
+        "0x46",
+        "0x47",
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B",
+        "0x4C",
+        "0x4D",
+        "0x4E",
+        "0x4F"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "gravity"
+      ],
+      "datasheet": "https://www.ti.com/product/INA219",
+      "reference": "https://i2c.net/boards/ina219/"
+    },
+    {
+      "part": "INA226",
+      "chip": "TI INA226",
+      "category": "Power monitoring",
+      "type": "adc",
+      "i2c_addresses": [
+        "0x40",
+        "0x41",
+        "0x42",
+        "0x43",
+        "0x44",
+        "0x45",
+        "0x46",
+        "0x47",
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B",
+        "0x4C",
+        "0x4D",
+        "0x4E",
+        "0x4F"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.7,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": "https://www.ti.com/product/INA226",
+      "reference": "https://i2c.net/boards/ina226/"
+    },
+    {
+      "part": "INA260",
+      "chip": "TI INA260",
+      "category": "Power monitoring",
+      "type": "adc",
+      "i2c_addresses": [
+        "0x40",
+        "0x41",
+        "0x42",
+        "0x43",
+        "0x44",
+        "0x45",
+        "0x46",
+        "0x47",
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B",
+        "0x4C",
+        "0x4D",
+        "0x4E",
+        "0x4F"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.7,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": "https://www.ti.com/product/INA260",
+      "reference": "https://i2c.net/boards/ina260/"
+    },
+    {
+      "part": "KX132",
+      "chip": "Kionix KX132",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x1E",
+        "0x1F"
+      ],
+      "address_selectable": true,
+      "voltage_min": 1.7,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "qwiic"
+      ],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/kx132/"
+    },
+    {
+      "part": "LIS3DH",
+      "chip": "ST LIS3DH",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x18",
+        "0x19"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.st.com/en/mems-and-sensors/lis3dh.html",
+      "reference": "https://i2c.net/boards/lis3dh/"
+    },
+    {
+      "part": "MAX17048",
+      "chip": "Analog Devices MAX17048",
+      "category": "Power monitoring",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x36"
+      ],
+      "address_selectable": false,
+      "voltage_min": 2.5,
+      "voltage_max": 4.5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.analog.com/en/products/max17048.html",
+      "reference": "https://i2c.net/boards/max17048/"
+    },
+    {
+      "part": "MCP23017",
+      "chip": "Microchip MCP23017",
+      "category": "GPIO expander",
+      "type": "expander",
+      "i2c_addresses": [
+        "0x20",
+        "0x21",
+        "0x22",
+        "0x23",
+        "0x24",
+        "0x25",
+        "0x26",
+        "0x27"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.microchip.com/en-us/product/MCP23017",
+      "reference": "https://i2c.net/boards/mcp23017/"
+    },
+    {
+      "part": "MCP9808",
+      "chip": "Microchip MCP9808",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x18",
+        "0x19",
+        "0x1A",
+        "0x1B",
+        "0x1C",
+        "0x1D",
+        "0x1E",
+        "0x1F"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.7,
+      "voltage_max": 5.5,
+      "connector_standards": [
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.microchip.com/en-us/product/MCP9808",
+      "reference": "https://i2c.net/boards/mcp9808/"
+    },
+    {
+      "part": "MLX90614",
+      "chip": "Melexis MLX90614",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x5A"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "gravity"
+      ],
+      "datasheet": "https://www.melexis.com/en/product/MLX90614/",
+      "reference": "https://i2c.net/boards/mlx90614/"
+    },
+    {
+      "part": "MLX90640",
+      "chip": "Melexis MLX90640",
+      "category": "Thermal imaging",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x33"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [],
+      "datasheet": "https://www.melexis.com/en/product/MLX90640/",
+      "reference": "https://i2c.net/boards/mlx90640/"
+    },
+    {
+      "part": "MPU-6050",
+      "chip": "InvenSense MPU-6050",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x68",
+        "0x69"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "grove"
+      ],
+      "datasheet": "https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/",
+      "reference": "https://i2c.net/boards/mpu6050/"
+    },
+    {
+      "part": "NEO-M8P-2",
+      "chip": "u-blox NEO-M8P-2",
+      "category": "Positioning",
+      "type": "gps",
+      "i2c_addresses": [
+        "0x42"
+      ],
+      "address_selectable": false,
+      "voltage_min": 2.7,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "qwiic"
+      ],
+      "datasheet": "https://www.u-blox.com/en/product/neo-m8p-series",
+      "reference": "https://i2c.net/boards/neo-m8p-2/"
+    },
+    {
+      "part": "PCA9685",
+      "chip": "NXP PCA9685",
+      "category": "PWM / servo driver",
+      "type": "driver",
+      "i2c_addresses": [
+        "0x40",
+        "0x41",
+        "0x42",
+        "0x43",
+        "0x44",
+        "0x45",
+        "0x46",
+        "0x47",
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B",
+        "0x4C",
+        "0x4D",
+        "0x4E",
+        "0x4F"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.3,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/pca9685/"
+    },
+    {
+      "part": "PCF8574",
+      "chip": "TI/NXP PCF8574",
+      "category": "GPIO expander",
+      "type": "expander",
+      "i2c_addresses": [
+        "0x20",
+        "0x21",
+        "0x22",
+        "0x23",
+        "0x24",
+        "0x25",
+        "0x26",
+        "0x27"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.5,
+      "voltage_max": 6,
+      "connector_standards": [],
+      "datasheet": "https://www.ti.com/product/PCF8574",
+      "reference": "https://i2c.net/boards/pcf8574/"
+    },
+    {
+      "part": "PCF8575",
+      "chip": "TI/NXP PCF8575",
+      "category": "GPIO expander",
+      "type": "expander",
+      "i2c_addresses": [
+        "0x20",
+        "0x21",
+        "0x22",
+        "0x23",
+        "0x24",
+        "0x25",
+        "0x26",
+        "0x27"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.5,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": "https://www.ti.com/product/PCF8575",
+      "reference": "https://i2c.net/boards/pcf8575/"
+    },
+    {
+      "part": "PCF8591",
+      "chip": "NXP PCF8591",
+      "category": "ADC",
+      "type": "adc",
+      "i2c_addresses": [
+        "0x48",
+        "0x49",
+        "0x4A",
+        "0x4B",
+        "0x4C",
+        "0x4D",
+        "0x4E",
+        "0x4F"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.5,
+      "voltage_max": 6,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/pcf8591/"
+    },
+    {
+      "part": "SCD40",
+      "chip": "Sensirion SCD40",
+      "category": "Air quality",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x62"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://sensirion.com/products/catalog/SCD40",
+      "reference": "https://i2c.net/boards/scd40/"
+    },
+    {
+      "part": "SCD41",
+      "chip": "Sensirion SCD41",
+      "category": "Air quality",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x62"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://sensirion.com/products/catalog/SCD41",
+      "reference": "https://i2c.net/boards/scd41/"
+    },
+    {
+      "part": "SEN0322",
+      "chip": "DFRobot SEN0322",
+      "category": "Air quality",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x70",
+        "0x71",
+        "0x72",
+        "0x73"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "gravity"
+      ],
+      "datasheet": "https://wiki.dfrobot.com/Gravity_I2C_Oxygen_Sensor_SKU_SEN0322",
+      "reference": "https://i2c.net/boards/sen0322/"
+    },
+    {
+      "part": "SH1106 OLED",
+      "chip": "Sino Wealth SH1106",
+      "category": "Display",
+      "type": "display",
+      "i2c_addresses": [
+        "0x3C",
+        "0x3D"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/sh1106/"
+    },
+    {
+      "part": "SHT30",
+      "chip": "Sensirion SHT30",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x44",
+        "0x45"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.4,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": "https://sensirion.com/products/catalog/SHT30-DIS-B",
+      "reference": "https://i2c.net/boards/sht30/"
+    },
+    {
+      "part": "SHT31",
+      "chip": "Sensirion SHT31",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x44",
+        "0x45"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "stemma-qt",
+        "grove"
+      ],
+      "datasheet": "https://sensirion.com/products/catalog/SHT31-DIS-B",
+      "reference": "https://i2c.net/boards/sht31/"
+    },
+    {
+      "part": "SHT45",
+      "chip": "Sensirion SHT45",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x44"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://sensirion.com/products/catalog/SHT45",
+      "reference": "https://i2c.net/boards/sht45/"
+    },
+    {
+      "part": "Si5351A",
+      "chip": "Skyworks Si5351A",
+      "category": "Clock generator",
+      "type": "clock",
+      "i2c_addresses": [
+        "0x60"
+      ],
+      "address_selectable": false,
+      "voltage_min": 2.5,
+      "voltage_max": 3.6,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/si5351a/"
+    },
+    {
+      "part": "SSD1306 OLED",
+      "chip": "Solomon SSD1306",
+      "category": "Display",
+      "type": "display",
+      "i2c_addresses": [
+        "0x3C",
+        "0x3D"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt",
+        "grove"
+      ],
+      "datasheet": "https://www.solomon-systech.com/product/ssd1306/",
+      "reference": "https://i2c.net/boards/ssd1306/"
+    },
+    {
+      "part": "TCA9546A",
+      "chip": "TI TCA9546A",
+      "category": "Bus multiplexer",
+      "type": "mux",
+      "i2c_addresses": [
+        "0x70",
+        "0x71",
+        "0x72",
+        "0x73",
+        "0x74",
+        "0x75",
+        "0x76",
+        "0x77"
+      ],
+      "address_selectable": true,
+      "voltage_min": 1.65,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": "https://www.ti.com/product/TCA9546A",
+      "reference": "https://i2c.net/boards/tca9546a/"
+    },
+    {
+      "part": "TFmini Plus",
+      "chip": "Benewake TFmini Plus",
+      "category": "Distance",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x10"
+      ],
+      "address_selectable": false,
+      "voltage_min": 4.5,
+      "voltage_max": 6,
+      "connector_standards": [],
+      "datasheet": "https://en.benewake.com/TFminiPlus/index.html",
+      "reference": "https://i2c.net/boards/tfmini-plus/"
+    },
+    {
+      "part": "TPA2016D2",
+      "chip": "TI TPA2016D2",
+      "category": "Audio",
+      "type": "audio amp",
+      "i2c_addresses": [
+        "0x58"
+      ],
+      "address_selectable": false,
+      "voltage_min": 2.5,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": "https://www.ti.com/product/TPA2016D2",
+      "reference": "https://i2c.net/boards/tpa2016d2/"
+    },
+    {
+      "part": "VEML7700",
+      "chip": "Vishay VEML7700",
+      "category": "Light",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x10"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.vishay.com/docs/84286/veml7700.pdf",
+      "reference": "https://i2c.net/boards/veml7700/"
+    },
+    {
+      "part": "VL53L0X",
+      "chip": "ST VL53L0X",
+      "category": "Distance",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x29"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.st.com/en/imaging-and-photonics-solutions/vl53l0x.html",
+      "reference": "https://i2c.net/boards/vl53l0x/"
+    },
+    {
+      "part": "VL53L1X",
+      "chip": "ST VL53L1X",
+      "category": "Distance",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x29"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html",
+      "reference": "https://i2c.net/boards/vl53l1x/"
+    },
+    {
+      "part": "XGZP",
+      "chip": "CFSensor XGZP6847D / XGZP6897D",
+      "category": "Pressure",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x6D"
+      ],
+      "address_selectable": false,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/xgzp/"
+    },
+    {
+      "part": "XL9535",
+      "chip": "XL9535 (PCA9535-compatible)",
+      "category": "GPIO expander",
+      "type": "expander",
+      "i2c_addresses": [
+        "0x20",
+        "0x21",
+        "0x22",
+        "0x23",
+        "0x24",
+        "0x25",
+        "0x26",
+        "0x27"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3.3,
+      "voltage_max": 5,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/xl9535/"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "name": "i2c-address-dataset",
+    "description": "Curated, datasheet-checked i2c addresses, voltages and connector data for common sensors and breakout boards.",
+    "source": "https://i2c.net",
+    "license": "CC-BY-4.0",
+    "generated": "2026-07-24",
+    "board_count": 50
+  },
+  "standards": [
+    {
+      "standard": "Breakout Garden",
+      "vendor": "Pimoroni",
+      "connector": "5-pin edge",
+      "pins": 5,
+      "pitch_mm": 2.54,
+      "logic": "3v3",
+      "pinout": [
+        "3V3",
+        "SDA",
+        "SCL",
+        "INT",
+        "GND"
+      ],
+      "chainable": false,
+      "official_docs": "https://shop.pimoroni.com/collections/breakout-garden",
+      "reference": "https://i2c.net/standards/breakout-garden/"
+    },
+    {
+      "standard": "Gravity",
+      "vendor": "DFRobot",
+      "connector": "Gravity 4-pin",
+      "pins": 4,
+      "pitch_mm": 2,
+      "logic": "varies",
+      "pinout": [
+        "VCC",
+        "GND",
+        "SCL",
+        "SDA"
+      ],
+      "chainable": false,
+      "official_docs": "https://www.dfrobot.com/gravity",
+      "reference": "https://i2c.net/standards/gravity/"
+    },
+    {
+      "standard": "Grove",
+      "vendor": "Seeed Studio",
+      "connector": "Grove 4-pin",
+      "pins": 4,
+      "pitch_mm": 2,
+      "logic": "varies",
+      "pinout": [
+        "SCL",
+        "SDA",
+        "VCC",
+        "GND"
+      ],
+      "chainable": false,
+      "official_docs": "https://wiki.seeedstudio.com/Grove_System/",
+      "reference": "https://i2c.net/standards/grove/"
+    },
+    {
+      "standard": "Qwiic",
+      "vendor": "SparkFun",
+      "connector": "JST-SH",
+      "pins": 4,
+      "pitch_mm": 1,
+      "logic": "3v3",
+      "pinout": [
+        "GND",
+        "3V3",
+        "SDA",
+        "SCL"
+      ],
+      "chainable": true,
+      "official_docs": "https://www.sparkfun.com/qwiic",
+      "reference": "https://i2c.net/standards/qwiic/"
+    },
+    {
+      "standard": "STEMMA (classic)",
+      "vendor": "Adafruit",
+      "connector": "JST-PH",
+      "pins": 4,
+      "pitch_mm": 2,
+      "logic": "3v3-5v",
+      "pinout": [
+        "SCL",
+        "SDA",
+        "V+",
+        "GND"
+      ],
+      "chainable": true,
+      "official_docs": "https://learn.adafruit.com/introducing-adafruit-stemma-qt",
+      "reference": "https://i2c.net/standards/stemma/"
+    },
+    {
+      "standard": "STEMMA QT",
+      "vendor": "Adafruit",
+      "connector": "JST-SH",
+      "pins": 4,
+      "pitch_mm": 1,
+      "logic": "3v3-5v",
+      "pinout": [
+        "GND",
+        "V+",
+        "SDA",
+        "SCL"
+      ],
+      "chainable": true,
+      "official_docs": "https://learn.adafruit.com/introducing-adafruit-stemma-qt",
+      "reference": "https://i2c.net/standards/stemma-qt/"
+    }
+  ]
+}
