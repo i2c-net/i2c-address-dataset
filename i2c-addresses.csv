@@ -20,6 +20,7 @@ INA219,TI INA219,Power monitoring,adc,0x40|0x41|0x42|0x43|0x44|0x45|0x46|0x47|0x
 INA226,TI INA226,Power monitoring,adc,0x40|0x41|0x42|0x43|0x44|0x45|0x46|0x47|0x48|0x49|0x4A|0x4B|0x4C|0x4D|0x4E|0x4F,true,2.7,5.5,,https://www.ti.com/product/INA226,https://i2c.net/boards/ina226/
 INA260,TI INA260,Power monitoring,adc,0x40|0x41|0x42|0x43|0x44|0x45|0x46|0x47|0x48|0x49|0x4A|0x4B|0x4C|0x4D|0x4E|0x4F,true,2.7,5.5,,https://www.ti.com/product/INA260,https://i2c.net/boards/ina260/
 KX132,Kionix KX132,Motion,sensor,0x1E|0x1F,true,1.7,3.6,qwiic,,https://i2c.net/boards/kx132/
+LIS2HH12,ST LIS2HH12,Motion,sensor,0x1D|0x1E,true,1.71,3.6,,,https://i2c.net/boards/lis2hh12/
 LIS3DH,ST LIS3DH,Motion,sensor,0x18|0x19,true,3.3,5,qwiic|stemma-qt,https://www.st.com/en/mems-and-sensors/lis3dh.html,https://i2c.net/boards/lis3dh/
 MAX17048,Analog Devices MAX17048,Power monitoring,sensor,0x36,false,2.5,4.5,qwiic|stemma-qt,https://www.analog.com/en/products/max17048.html,https://i2c.net/boards/max17048/
 MCP23017,Microchip MCP23017,GPIO expander,expander,0x20|0x21|0x22|0x23|0x24|0x25|0x26|0x27,true,3.3,5,qwiic|stemma-qt,https://www.microchip.com/en-us/product/MCP23017,https://i2c.net/boards/mcp23017/

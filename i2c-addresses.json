@@ -4,8 +4,8 @@
     "description": "Curated, datasheet-checked i2c addresses, voltages and connector data for common sensors and breakout boards.",
     "source": "https://i2c.net",
     "license": "CC-BY-4.0",
-    "generated": "2026-07-24",
-    "board_count": 50
+    "generated": "2026-08-18",
+    "board_count": 51
   },
   "boards": [
     {
@@ -425,6 +425,22 @@
       ],
       "datasheet": null,
       "reference": "https://i2c.net/boards/kx132/"
+    },
+    {
+      "part": "LIS2HH12",
+      "chip": "ST LIS2HH12",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x1D",
+        "0x1E"
+      ],
+      "address_selectable": true,
+      "voltage_min": 1.71,
+      "voltage_max": 3.6,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/lis2hh12/"
     },
     {
       "part": "LIS3DH",

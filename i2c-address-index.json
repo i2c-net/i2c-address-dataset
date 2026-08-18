@@ -4,8 +4,8 @@
     "description": "Curated, datasheet-checked i2c addresses, voltages and connector data for common sensors and breakout boards.",
     "source": "https://i2c.net",
     "license": "CC-BY-4.0",
-    "generated": "2026-07-24",
-    "board_count": 50
+    "generated": "2026-08-18",
+    "board_count": 51
   },
   "addresses": {
     "0x10": [
@@ -31,11 +31,13 @@
     ],
     "0x1D": [
       "ADXL345",
+      "LIS2HH12",
       "MCP9808"
     ],
     "0x1E": [
       "HMC5883L",
       "KX132",
+      "LIS2HH12",
       "MCP9808"
     ],
     "0x1F": [
