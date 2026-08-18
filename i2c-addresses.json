@@ -5,7 +5,7 @@
     "source": "https://i2c.net",
     "license": "CC-BY-4.0",
     "generated": "2026-08-18",
-    "board_count": 51
+    "board_count": 52
   },
   "boards": [
     {
@@ -903,6 +903,28 @@
       "connector_standards": [],
       "datasheet": "https://www.ti.com/product/TPA2016D2",
       "reference": "https://i2c.net/boards/tpa2016d2/"
+    },
+    {
+      "part": "TPIC2810",
+      "chip": "TI TPIC2810",
+      "category": "LED driver",
+      "type": "driver",
+      "i2c_addresses": [
+        "0x60",
+        "0x61",
+        "0x62",
+        "0x63",
+        "0x64",
+        "0x65",
+        "0x66",
+        "0x67"
+      ],
+      "address_selectable": true,
+      "voltage_min": 3,
+      "voltage_max": 5.5,
+      "connector_standards": [],
+      "datasheet": null,
+      "reference": "https://i2c.net/boards/tpic2810/"
     },
     {
       "part": "VEML7700",

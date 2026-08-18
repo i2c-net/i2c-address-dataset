@@ -45,6 +45,7 @@ SSD1306 OLED,Solomon SSD1306,Display,display,0x3C|0x3D,true,3.3,5,qwiic|stemma-q
 TCA9546A,TI TCA9546A,Bus multiplexer,mux,0x70|0x71|0x72|0x73|0x74|0x75|0x76|0x77,true,1.65,5.5,,https://www.ti.com/product/TCA9546A,https://i2c.net/boards/tca9546a/
 TFmini Plus,Benewake TFmini Plus,Distance,sensor,0x10,false,4.5,6,,https://en.benewake.com/TFminiPlus/index.html,https://i2c.net/boards/tfmini-plus/
 TPA2016D2,TI TPA2016D2,Audio,audio amp,0x58,false,2.5,5.5,,https://www.ti.com/product/TPA2016D2,https://i2c.net/boards/tpa2016d2/
+TPIC2810,TI TPIC2810,LED driver,driver,0x60|0x61|0x62|0x63|0x64|0x65|0x66|0x67,true,3,5.5,,,https://i2c.net/boards/tpic2810/
 VEML7700,Vishay VEML7700,Light,sensor,0x10,false,3.3,5,qwiic|stemma-qt,https://www.vishay.com/docs/84286/veml7700.pdf,https://i2c.net/boards/veml7700/
 VL53L0X,ST VL53L0X,Distance,sensor,0x29,false,3.3,5,qwiic|stemma-qt,https://www.st.com/en/imaging-and-photonics-solutions/vl53l0x.html,https://i2c.net/boards/vl53l0x/
 VL53L1X,ST VL53L1X,Distance,sensor,0x29,false,3.3,5,qwiic|stemma-qt,https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html,https://i2c.net/boards/vl53l1x/

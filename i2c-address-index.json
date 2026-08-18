@@ -5,7 +5,7 @@
     "source": "https://i2c.net",
     "license": "CC-BY-4.0",
     "generated": "2026-08-18",
-    "board_count": 51
+    "board_count": 52
   },
   "addresses": {
     "0x10": [
@@ -258,11 +258,31 @@
       "BH1750"
     ],
     "0x60": [
-      "Si5351A"
+      "Si5351A",
+      "TPIC2810"
+    ],
+    "0x61": [
+      "TPIC2810"
     ],
     "0x62": [
       "SCD40",
-      "SCD41"
+      "SCD41",
+      "TPIC2810"
+    ],
+    "0x63": [
+      "TPIC2810"
+    ],
+    "0x64": [
+      "TPIC2810"
+    ],
+    "0x65": [
+      "TPIC2810"
+    ],
+    "0x66": [
+      "TPIC2810"
+    ],
+    "0x67": [
+      "TPIC2810"
     ],
     "0x68": [
       "AMG8833",
