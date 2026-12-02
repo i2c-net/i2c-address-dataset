@@ -4,8 +4,8 @@
     "description": "Curated, datasheet-checked i2c addresses, voltages and connector data for common sensors and breakout boards.",
     "source": "https://i2c.net",
     "license": "CC-BY-4.0",
-    "generated": "2026-08-18",
-    "board_count": 52
+    "generated": "2026-12-02",
+    "board_count": 62
   },
   "boards": [
     {
@@ -196,6 +196,23 @@
       "reference": "https://i2c.net/boards/bme680/"
     },
     {
+      "part": "BMP180",
+      "chip": "Bosch BMP180",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x77"
+      ],
+      "address_selectable": false,
+      "voltage_min": 1.8,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "grove"
+      ],
+      "datasheet": "https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf",
+      "reference": "https://i2c.net/boards/bmp180/"
+    },
+    {
       "part": "BMP280",
       "chip": "Bosch BMP280",
       "category": "Environmental",
@@ -213,6 +230,24 @@
       ],
       "datasheet": "https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/",
       "reference": "https://i2c.net/boards/bmp280/"
+    },
+    {
+      "part": "BNO055",
+      "chip": "Bosch BNO055",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x28",
+        "0x29"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.4,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "stemma-qt"
+      ],
+      "datasheet": "https://cdn-shop.adafruit.com/datasheets/BST_BNO055_DS000_12.pdf",
+      "reference": "https://i2c.net/boards/bno055/"
     },
     {
       "part": "BNO080",
@@ -233,6 +268,25 @@
       "reference": "https://i2c.net/boards/bno080/"
     },
     {
+      "part": "CCS811",
+      "chip": "ams CCS811",
+      "category": "Air quality",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x5A",
+        "0x5B"
+      ],
+      "address_selectable": true,
+      "voltage_min": 1.8,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://cdn.sparkfun.com/assets/learn_tutorials/1/4/3/CCS811_Datasheet-DS000459.pdf",
+      "reference": "https://i2c.net/boards/ccs811/"
+    },
+    {
       "part": "DRV2605L",
       "chip": "TI DRV2605L",
       "category": "Haptics",
@@ -246,6 +300,23 @@
       "connector_standards": [],
       "datasheet": "https://www.ti.com/product/DRV2605L",
       "reference": "https://i2c.net/boards/drv2605l/"
+    },
+    {
+      "part": "DS1307",
+      "chip": "Maxim DS1307",
+      "category": "Real-time clock",
+      "type": "rtc",
+      "i2c_addresses": [
+        "0x68"
+      ],
+      "address_selectable": false,
+      "voltage_min": 4.5,
+      "voltage_max": 5.5,
+      "connector_standards": [
+        "grove"
+      ],
+      "datasheet": "https://cdn-shop.adafruit.com/datasheets/DS1307.pdf",
+      "reference": "https://i2c.net/boards/ds1307/"
     },
     {
       "part": "DS3231",
@@ -315,6 +386,21 @@
       ],
       "datasheet": null,
       "reference": "https://i2c.net/boards/hmc5883l/"
+    },
+    {
+      "part": "HTU21D",
+      "chip": "TE Connectivity HTU21D(F)",
+      "category": "Environmental",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x40"
+      ],
+      "address_selectable": false,
+      "voltage_min": 1.5,
+      "voltage_max": 3.6,
+      "connector_standards": [],
+      "datasheet": "https://cdn-shop.adafruit.com/datasheets/1899_HTU21D.pdf",
+      "reference": "https://i2c.net/boards/htu21d/"
     },
     {
       "part": "INA219",
@@ -505,6 +591,31 @@
       "reference": "https://i2c.net/boards/mcp23017/"
     },
     {
+      "part": "MCP4725",
+      "chip": "Microchip MCP4725",
+      "category": "DAC",
+      "type": "dac",
+      "i2c_addresses": [
+        "0x60",
+        "0x61",
+        "0x62",
+        "0x63",
+        "0x64",
+        "0x65",
+        "0x66",
+        "0x67"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.7,
+      "voltage_max": 5.5,
+      "connector_standards": [
+        "qwiic",
+        "stemma-qt"
+      ],
+      "datasheet": "https://ww1.microchip.com/downloads/en/devicedoc/22039d.pdf",
+      "reference": "https://i2c.net/boards/mcp4725/"
+    },
+    {
       "part": "MCP9808",
       "chip": "Microchip MCP9808",
       "category": "Environmental",
@@ -561,6 +672,27 @@
       "reference": "https://i2c.net/boards/mlx90640/"
     },
     {
+      "part": "MPR121",
+      "chip": "NXP MPR121",
+      "category": "Capacitive touch",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x5A",
+        "0x5B",
+        "0x5C",
+        "0x5D"
+      ],
+      "address_selectable": true,
+      "voltage_min": 1.71,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "stemma-qt",
+        "grove"
+      ],
+      "datasheet": "https://cdn-shop.adafruit.com/datasheets/MPR121.pdf",
+      "reference": "https://i2c.net/boards/mpr121/"
+    },
+    {
       "part": "MPU-6050",
       "chip": "InvenSense MPU-6050",
       "category": "Motion",
@@ -578,6 +710,24 @@
       ],
       "datasheet": "https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/",
       "reference": "https://i2c.net/boards/mpu6050/"
+    },
+    {
+      "part": "MPU-9250",
+      "chip": "TDK InvenSense MPU-9250",
+      "category": "Motion",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x68",
+        "0x69"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.4,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "grove"
+      ],
+      "datasheet": "https://cdn.sparkfun.com/assets/learn_tutorials/5/5/0/MPU9250REV1.0.pdf",
+      "reference": "https://i2c.net/boards/mpu9250/"
     },
     {
       "part": "NEO-M8P-2",
@@ -875,6 +1025,23 @@
       "reference": "https://i2c.net/boards/tca9546a/"
     },
     {
+      "part": "TCS34725",
+      "chip": "ams TCS34725",
+      "category": "Light",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x29"
+      ],
+      "address_selectable": false,
+      "voltage_min": 2.7,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "grove"
+      ],
+      "datasheet": "https://cdn-shop.adafruit.com/datasheets/TCS34725.pdf",
+      "reference": "https://i2c.net/boards/tcs34725/"
+    },
+    {
       "part": "TFmini Plus",
       "chip": "Benewake TFmini Plus",
       "category": "Distance",
@@ -925,6 +1092,25 @@
       "connector_standards": [],
       "datasheet": null,
       "reference": "https://i2c.net/boards/tpic2810/"
+    },
+    {
+      "part": "TSL2561",
+      "chip": "ams TSL2561",
+      "category": "Light",
+      "type": "sensor",
+      "i2c_addresses": [
+        "0x29",
+        "0x39",
+        "0x49"
+      ],
+      "address_selectable": true,
+      "voltage_min": 2.7,
+      "voltage_max": 3.6,
+      "connector_standards": [
+        "grove"
+      ],
+      "datasheet": "https://cdn-shop.adafruit.com/datasheets/TSL2561.pdf",
+      "reference": "https://i2c.net/boards/tsl2561/"
     },
     {
       "part": "VEML7700",

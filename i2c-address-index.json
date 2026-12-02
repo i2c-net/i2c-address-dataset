@@ -4,8 +4,8 @@
     "description": "Curated, datasheet-checked i2c addresses, voltages and connector data for common sensors and breakout boards.",
     "source": "https://i2c.net",
     "license": "CC-BY-4.0",
-    "generated": "2026-08-18",
-    "board_count": 52
+    "generated": "2026-12-02",
+    "board_count": 62
   },
   "addresses": {
     "0x10": [
@@ -93,7 +93,13 @@
       "PCF8575",
       "XL9535"
     ],
+    "0x28": [
+      "BNO055"
+    ],
     "0x29": [
+      "BNO055",
+      "TCS34725",
+      "TSL2561",
       "VL53L0X",
       "VL53L1X"
     ],
@@ -107,7 +113,8 @@
       "AHT20"
     ],
     "0x39": [
-      "APDS-9960"
+      "APDS-9960",
+      "TSL2561"
     ],
     "0x3C": [
       "1.9inch Segment e-Paper",
@@ -120,6 +127,7 @@
       "SSD1306 OLED"
     ],
     "0x40": [
+      "HTU21D",
       "INA219",
       "INA226",
       "INA260",
@@ -189,7 +197,8 @@
       "INA226",
       "INA260",
       "PCA9685",
-      "PCF8591"
+      "PCF8591",
+      "TSL2561"
     ],
     "0x4A": [
       "ADS1015",
@@ -251,47 +260,68 @@
       "TPA2016D2"
     ],
     "0x5A": [
+      "CCS811",
       "DRV2605L",
-      "MLX90614"
+      "MLX90614",
+      "MPR121"
+    ],
+    "0x5B": [
+      "CCS811",
+      "MPR121"
     ],
     "0x5C": [
-      "BH1750"
+      "BH1750",
+      "MPR121"
+    ],
+    "0x5D": [
+      "MPR121"
     ],
     "0x60": [
+      "MCP4725",
       "Si5351A",
       "TPIC2810"
     ],
     "0x61": [
+      "MCP4725",
       "TPIC2810"
     ],
     "0x62": [
+      "MCP4725",
       "SCD40",
       "SCD41",
       "TPIC2810"
     ],
     "0x63": [
+      "MCP4725",
       "TPIC2810"
     ],
     "0x64": [
+      "MCP4725",
       "TPIC2810"
     ],
     "0x65": [
+      "MCP4725",
       "TPIC2810"
     ],
     "0x66": [
+      "MCP4725",
       "TPIC2810"
     ],
     "0x67": [
+      "MCP4725",
       "TPIC2810"
     ],
     "0x68": [
       "AMG8833",
+      "DS1307",
       "DS3231",
-      "MPU-6050"
+      "MPU-6050",
+      "MPU-9250"
     ],
     "0x69": [
       "AMG8833",
-      "MPU-6050"
+      "MPU-6050",
+      "MPU-9250"
     ],
     "0x6D": [
       "XGZP"
@@ -327,6 +357,7 @@
     "0x77": [
       "BME280",
       "BME680",
+      "BMP180",
       "BMP280",
       "TCA9546A"
     ]

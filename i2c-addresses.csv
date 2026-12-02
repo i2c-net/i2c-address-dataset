@@ -9,13 +9,18 @@ APDS-9960,Broadcom APDS-9960,Gesture,sensor,0x39,false,2.4,3.6,stemma-qt,https:/
 BH1750,Rohm BH1750,Light,sensor,0x23|0x5C,true,3.3,5,qwiic|stemma-qt|grove,,https://i2c.net/boards/bh1750/
 BME280,Bosch BME280,Environmental,sensor,0x76|0x77,true,3.3,5,qwiic|stemma-qt,https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/,https://i2c.net/boards/bme280/
 BME680,Bosch BME680,Air quality,sensor,0x76|0x77,true,3.3,5,qwiic|stemma-qt,https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors/bme680/,https://i2c.net/boards/bme680/
+BMP180,Bosch BMP180,Environmental,sensor,0x77,false,1.8,3.6,grove,https://cdn-shop.adafruit.com/datasheets/BST-BMP180-DS000-09.pdf,https://i2c.net/boards/bmp180/
 BMP280,Bosch BMP280,Environmental,sensor,0x76|0x77,true,3.3,5,qwiic|stemma-qt,https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/,https://i2c.net/boards/bmp280/
+BNO055,Bosch BNO055,Motion,sensor,0x28|0x29,true,2.4,3.6,stemma-qt,https://cdn-shop.adafruit.com/datasheets/BST_BNO055_DS000_12.pdf,https://i2c.net/boards/bno055/
 BNO080,CEVA BNO080,Motion,sensor,0x4A|0x4B,true,2.4,3.6,qwiic,,https://i2c.net/boards/bno080/
+CCS811,ams CCS811,Air quality,sensor,0x5A|0x5B,true,1.8,3.6,qwiic|stemma-qt,https://cdn.sparkfun.com/assets/learn_tutorials/1/4/3/CCS811_Datasheet-DS000459.pdf,https://i2c.net/boards/ccs811/
 DRV2605L,TI DRV2605L,Haptics,driver,0x5A,false,2.5,5.2,,https://www.ti.com/product/DRV2605L,https://i2c.net/boards/drv2605l/
+DS1307,Maxim DS1307,Real-time clock,rtc,0x68,false,4.5,5.5,grove,https://cdn-shop.adafruit.com/datasheets/DS1307.pdf,https://i2c.net/boards/ds1307/
 DS3231,Maxim DS3231,Real-time clock,rtc,0x68,false,3.3,5,qwiic|stemma-qt,https://www.analog.com/en/products/ds3231.html,https://i2c.net/boards/ds3231/
 EMC2101,Microchip EMC2101,Fan control,driver,0x4C,false,3,3.6,,https://www.microchip.com/en-us/product/EMC2101,https://i2c.net/boards/emc2101/
 ENS160,ScioSense ENS160,Air quality,sensor,0x52|0x53,true,3.3,5,qwiic|stemma-qt,https://www.sciosense.com/ens160/,https://i2c.net/boards/ens160/
 HMC5883L,Honeywell HMC5883L,Motion,sensor,0x1E,false,3.3,5,grove,,https://i2c.net/boards/hmc5883l/
+HTU21D,TE Connectivity HTU21D(F),Environmental,sensor,0x40,false,1.5,3.6,,https://cdn-shop.adafruit.com/datasheets/1899_HTU21D.pdf,https://i2c.net/boards/htu21d/
 INA219,TI INA219,Power monitoring,adc,0x40|0x41|0x42|0x43|0x44|0x45|0x46|0x47|0x48|0x49|0x4A|0x4B|0x4C|0x4D|0x4E|0x4F,true,3.3,5,gravity,https://www.ti.com/product/INA219,https://i2c.net/boards/ina219/
 INA226,TI INA226,Power monitoring,adc,0x40|0x41|0x42|0x43|0x44|0x45|0x46|0x47|0x48|0x49|0x4A|0x4B|0x4C|0x4D|0x4E|0x4F,true,2.7,5.5,,https://www.ti.com/product/INA226,https://i2c.net/boards/ina226/
 INA260,TI INA260,Power monitoring,adc,0x40|0x41|0x42|0x43|0x44|0x45|0x46|0x47|0x48|0x49|0x4A|0x4B|0x4C|0x4D|0x4E|0x4F,true,2.7,5.5,,https://www.ti.com/product/INA260,https://i2c.net/boards/ina260/
@@ -24,10 +29,13 @@ LIS2HH12,ST LIS2HH12,Motion,sensor,0x1D|0x1E,true,1.71,3.6,,,https://i2c.net/boa
 LIS3DH,ST LIS3DH,Motion,sensor,0x18|0x19,true,3.3,5,qwiic|stemma-qt,https://www.st.com/en/mems-and-sensors/lis3dh.html,https://i2c.net/boards/lis3dh/
 MAX17048,Analog Devices MAX17048,Power monitoring,sensor,0x36,false,2.5,4.5,qwiic|stemma-qt,https://www.analog.com/en/products/max17048.html,https://i2c.net/boards/max17048/
 MCP23017,Microchip MCP23017,GPIO expander,expander,0x20|0x21|0x22|0x23|0x24|0x25|0x26|0x27,true,3.3,5,qwiic|stemma-qt,https://www.microchip.com/en-us/product/MCP23017,https://i2c.net/boards/mcp23017/
+MCP4725,Microchip MCP4725,DAC,dac,0x60|0x61|0x62|0x63|0x64|0x65|0x66|0x67,true,2.7,5.5,qwiic|stemma-qt,https://ww1.microchip.com/downloads/en/devicedoc/22039d.pdf,https://i2c.net/boards/mcp4725/
 MCP9808,Microchip MCP9808,Environmental,sensor,0x18|0x19|0x1A|0x1B|0x1C|0x1D|0x1E|0x1F,true,2.7,5.5,stemma-qt,https://www.microchip.com/en-us/product/MCP9808,https://i2c.net/boards/mcp9808/
 MLX90614,Melexis MLX90614,Environmental,sensor,0x5A,false,3.3,5,gravity,https://www.melexis.com/en/product/MLX90614/,https://i2c.net/boards/mlx90614/
 MLX90640,Melexis MLX90640,Thermal imaging,sensor,0x33,false,3.3,5,,https://www.melexis.com/en/product/MLX90640/,https://i2c.net/boards/mlx90640/
+MPR121,NXP MPR121,Capacitive touch,sensor,0x5A|0x5B|0x5C|0x5D,true,1.71,3.6,stemma-qt|grove,https://cdn-shop.adafruit.com/datasheets/MPR121.pdf,https://i2c.net/boards/mpr121/
 MPU-6050,InvenSense MPU-6050,Motion,sensor,0x68|0x69,true,3.3,5,qwiic|grove,https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/,https://i2c.net/boards/mpu6050/
+MPU-9250,TDK InvenSense MPU-9250,Motion,sensor,0x68|0x69,true,2.4,3.6,grove,https://cdn.sparkfun.com/assets/learn_tutorials/5/5/0/MPU9250REV1.0.pdf,https://i2c.net/boards/mpu9250/
 NEO-M8P-2,u-blox NEO-M8P-2,Positioning,gps,0x42,false,2.7,3.6,qwiic,https://www.u-blox.com/en/product/neo-m8p-series,https://i2c.net/boards/neo-m8p-2/
 PCA9685,NXP PCA9685,PWM / servo driver,driver,0x40|0x41|0x42|0x43|0x44|0x45|0x46|0x47|0x48|0x49|0x4A|0x4B|0x4C|0x4D|0x4E|0x4F,true,2.3,5.5,,,https://i2c.net/boards/pca9685/
 PCF8574,TI/NXP PCF8574,GPIO expander,expander,0x20|0x21|0x22|0x23|0x24|0x25|0x26|0x27,true,2.5,6,,https://www.ti.com/product/PCF8574,https://i2c.net/boards/pcf8574/
@@ -43,9 +51,11 @@ SHT45,Sensirion SHT45,Environmental,sensor,0x44,false,3.3,5,qwiic|stemma-qt,http
 Si5351A,Skyworks Si5351A,Clock generator,clock,0x60,false,2.5,3.6,,,https://i2c.net/boards/si5351a/
 SSD1306 OLED,Solomon SSD1306,Display,display,0x3C|0x3D,true,3.3,5,qwiic|stemma-qt|grove,https://www.solomon-systech.com/product/ssd1306/,https://i2c.net/boards/ssd1306/
 TCA9546A,TI TCA9546A,Bus multiplexer,mux,0x70|0x71|0x72|0x73|0x74|0x75|0x76|0x77,true,1.65,5.5,,https://www.ti.com/product/TCA9546A,https://i2c.net/boards/tca9546a/
+TCS34725,ams TCS34725,Light,sensor,0x29,false,2.7,3.6,grove,https://cdn-shop.adafruit.com/datasheets/TCS34725.pdf,https://i2c.net/boards/tcs34725/
 TFmini Plus,Benewake TFmini Plus,Distance,sensor,0x10,false,4.5,6,,https://en.benewake.com/TFminiPlus/index.html,https://i2c.net/boards/tfmini-plus/
 TPA2016D2,TI TPA2016D2,Audio,audio amp,0x58,false,2.5,5.5,,https://www.ti.com/product/TPA2016D2,https://i2c.net/boards/tpa2016d2/
 TPIC2810,TI TPIC2810,LED driver,driver,0x60|0x61|0x62|0x63|0x64|0x65|0x66|0x67,true,3,5.5,,,https://i2c.net/boards/tpic2810/
+TSL2561,ams TSL2561,Light,sensor,0x29|0x39|0x49,true,2.7,3.6,grove,https://cdn-shop.adafruit.com/datasheets/TSL2561.pdf,https://i2c.net/boards/tsl2561/
 VEML7700,Vishay VEML7700,Light,sensor,0x10,false,3.3,5,qwiic|stemma-qt,https://www.vishay.com/docs/84286/veml7700.pdf,https://i2c.net/boards/veml7700/
 VL53L0X,ST VL53L0X,Distance,sensor,0x29,false,3.3,5,qwiic|stemma-qt,https://www.st.com/en/imaging-and-photonics-solutions/vl53l0x.html,https://i2c.net/boards/vl53l0x/
 VL53L1X,ST VL53L1X,Distance,sensor,0x29,false,3.3,5,qwiic|stemma-qt,https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html,https://i2c.net/boards/vl53l1x/

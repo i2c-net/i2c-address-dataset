@@ -1,6 +1,6 @@
 # i2c-address-dataset
 
-A curated, **datasheet-checked** dataset of i2c addresses, operating voltages and connector-ecosystem data for 50 of the most common sensors and breakout boards — as plain JSON and CSV, free to use in your own tools, libraries and scanners.
+A curated, **datasheet-checked** dataset of i2c addresses, operating voltages and connector-ecosystem data for 62 of the most common sensors and breakout boards — as plain JSON and CSV, free to use in your own tools, libraries and scanners.
 
 Maintained as the machine-readable companion to **[i2c.net](https://i2c.net)**, the structured reference for the i2c bus.
 
@@ -51,7 +51,7 @@ Addresses are the **7-bit form** (`0x08`–`0x77`) — what `i2cdetect` and the 
 ```js
 import data from "./i2c-addresses.json" with { type: "json" };
 const at0x68 = data.boards.filter(b => b.i2c_addresses.includes("0x68"));
-// -> DS3231, MPU-6050, AMG8833 ... the classic 0x68 pile-up
+// -> AMG8833, DS1307, DS3231, MPU-6050, MPU-9250: the classic 0x68 pile-up
 ```
 
 **Python**
@@ -64,7 +64,7 @@ selectable = [b["part"] for b in boards if b["address_selectable"]]
 **Reverse lookup — "what's at this address?"**
 ```js
 import idx from "./i2c-address-index.json" with { type: "json" };
-console.log(idx.addresses["0x3C"]);  // ["SSD1306 OLED", "SH1106 OLED", "1.9inch Segment e-Paper"]
+console.log(idx.addresses["0x3C"]);  // ["1.9inch Segment e-Paper", "SH1106 OLED", "SSD1306 OLED"]
 ```
 
 ## Related, on i2c.net
